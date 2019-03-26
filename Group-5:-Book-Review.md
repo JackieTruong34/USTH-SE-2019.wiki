@@ -1,5 +1,5 @@
 About the project:
-- We will create a website to review books( focus on Harry Potter)
+- We will create a website for people to read the reviews about specific books
 
 Members:
 - Truong Quoc Khanh: leader, back-end
