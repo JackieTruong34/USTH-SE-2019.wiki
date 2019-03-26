@@ -5,7 +5,7 @@ Members:
 - Truong Quoc Khanh: leader, back-end
 - Pham Viet Minh Duc: font-end
 - Do Dang Minh Duc: back-end
-- Dinh Van Luong: tester, data collector
+- Dinh Van Luong: data collector
 
 Languages:
 - Html, css, javascript
