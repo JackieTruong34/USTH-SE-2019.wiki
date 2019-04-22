@@ -1,1 +1,0 @@
-<h1> Link to our final project: [Click here](https://frozen-fjord-27521.herokuapp.com/catalog?fbclid=IwAR0zftiAKFZxMsI1rGecXKzEyvHB-H-CXCTyQ1rP9sVdvoQK3wGqhMzUgt8) </h1>
